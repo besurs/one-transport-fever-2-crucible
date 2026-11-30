@@ -199,6 +199,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Transport Fever 2 · Updated 2026-11-29 · Shared under the MIT License*
+*Transport Fever 2 · Updated 2026-11-30 · Shared under the MIT License*
 
-<!-- updated 2026-11-29 -->
+<!-- updated 2026-11-30 -->
