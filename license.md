@@ -199,4 +199,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Transport Fever 2 · Updated 2026-12-07 · Shared under the MIT License*
+*Transport Fever 2 · Updated 2026-12-08 · Shared under the MIT License*
